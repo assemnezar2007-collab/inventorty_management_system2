@@ -1,4 +1,3 @@
-# inventorty_management_system2
 # Inventory Management System (C++)
 
 ## Description
